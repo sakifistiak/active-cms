@@ -1,0 +1,8 @@
+[13-Jan-2026 16:24:27 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/agamicom/public_html/app/Http/Controllers/ContactController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/app/Http/Controllers/ContactController.php on line 13
+[31-Mar-2026 17:57:59 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/agamicom/public_html/app/Http/Controllers/ContactController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/app/Http/Controllers/ContactController.php on line 13

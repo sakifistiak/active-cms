@@ -1,0 +1,72 @@
+[20-Jan-2026 08:38:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/app.php on line 16
+[20-Jan-2026 08:38:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/app.php on line 16
+[20-Jan-2026 08:38:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/app.php on line 16
+[20-Jan-2026 08:45:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/database.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/database.php on line 16
+[20-Jan-2026 08:45:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/database.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/database.php on line 16
+[20-Jan-2026 08:45:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/database.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/database.php on line 16
+[20-Jan-2026 08:51:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/mail.php on line 19
+[20-Jan-2026 08:51:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/mail.php on line 19
+[20-Jan-2026 08:51:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/mail.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/mail.php on line 19
+[20-Jan-2026 08:57:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/services.php on line 18
+[20-Jan-2026 08:57:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/services.php on line 18
+[20-Jan-2026 08:57:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/services.php on line 18
+[20-Jan-2026 09:03:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/queue.php on line 16
+[20-Jan-2026 09:03:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/queue.php on line 16
+[20-Jan-2026 09:03:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/queue.php on line 16
+[20-Jan-2026 09:08:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/broadcasting.php on line 18
+[20-Jan-2026 09:08:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/broadcasting.php on line 18
+[20-Jan-2026 09:10:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/agamicom/public_html/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/config/broadcasting.php on line 18

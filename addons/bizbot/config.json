@@ -1,0 +1,26 @@
+{
+    "name": "BizBot - WhatsApp & SMS for WooCommerce",
+    "unique_identifier": "bizbot",
+    "version": "1.0",
+    "minimum_item_version": "1.0",
+    "activated": 1,
+    "addon_banner": "banner.jpg",
+    "author": "Antigravity",
+    "item_id": "bizbot",
+    "directory": [
+        {
+            "name": [
+                "addons/bizbot"
+            ]
+        }
+    ],
+    "files": [],
+    "folders": [
+        {
+            "root_directory": "addons/bizbot",
+            "update_directory": "addons/bizbot"
+        }
+    ],
+    "namespace": "Addons\\Bizbot",
+    "purchase_code": null
+}

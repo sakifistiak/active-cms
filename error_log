@@ -1,0 +1,146 @@
+[26-Nov-2025 16:27:11 UTC] PHP Fatal error:  Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.33. in /home/agamicom/public_html/vendor/composer/platform_check.php on line 28
+[03-Dec-2025 04:57:42 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[03-Dec-2025 04:57:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[31-Dec-2025 00:29:13 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[31-Dec-2025 00:29:13 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[31-Dec-2025 05:21:46 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[31-Dec-2025 05:21:46 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[31-Dec-2025 14:27:31 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[31-Dec-2025 14:27:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[01-Jan-2026 22:24:39 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[01-Jan-2026 22:24:39 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[13-Jan-2026 12:05:24 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[13-Jan-2026 12:05:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[13-Jan-2026 18:07:37 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[13-Jan-2026 18:07:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[13-Jan-2026 19:02:35 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[13-Jan-2026 19:02:35 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[14-Jan-2026 01:38:38 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[14-Jan-2026 01:38:38 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[14-Jan-2026 02:09:28 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[14-Jan-2026 02:09:28 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[14-Jan-2026 11:57:25 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[14-Jan-2026 11:57:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[14-Jan-2026 12:07:41 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[14-Jan-2026 12:07:41 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/alt/php82/usr/share/pear:/opt/alt/php82/usr/share/php:/usr/share/pear:/usr/share/php') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[22-Jan-2026 15:54:59 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.34. in /home/agamicom/public_html/vendor/composer/platform_check.php:26
+Stack trace:
+#0 /home/agamicom/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/agamicom/public_html/vendor/autoload.php(22): ComposerAutoloaderInit9ba91b337641acdb48ac625f9d199173::getLoader()
+#2 /home/agamicom/public_html/index.php(26): require('/home/agamicom/...')
+#3 {main}
+  thrown in /home/agamicom/public_html/vendor/composer/platform_check.php on line 26
+[22-Jan-2026 15:55:04 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.34. in /home/agamicom/public_html/vendor/composer/platform_check.php:26
+Stack trace:
+#0 /home/agamicom/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/agamicom/public_html/vendor/autoload.php(22): ComposerAutoloaderInit9ba91b337641acdb48ac625f9d199173::getLoader()
+#2 /home/agamicom/public_html/index.php(26): require('/home/agamicom/...')
+#3 {main}
+  thrown in /home/agamicom/public_html/vendor/composer/platform_check.php on line 26
+[22-Jan-2026 15:57:58 UTC] PHP Fatal error:  Uncaught RuntimeException: Composer detected issues in your platform: Your Composer dependencies require a PHP version ">= 8.2.0". You are running 8.1.34. in /home/agamicom/public_html/vendor/composer/platform_check.php:26
+Stack trace:
+#0 /home/agamicom/public_html/vendor/composer/autoload_real.php(25): require()
+#1 /home/agamicom/public_html/vendor/autoload.php(22): ComposerAutoloaderInit9ba91b337641acdb48ac625f9d199173::getLoader()
+#2 /home/agamicom/public_html/index.php(26): require('/home/agamicom/...')
+#3 {main}
+  thrown in /home/agamicom/public_html/vendor/composer/platform_check.php on line 26
+[24-Jan-2026 10:43:18 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[25-Jan-2026 16:39:18 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[27-Jan-2026 20:57:40 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[27-Jan-2026 20:57:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[31-Jan-2026 21:25:49 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[31-Jan-2026 21:25:49 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[03-Feb-2026 22:24:40 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[03-Feb-2026 22:24:40 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[20-Feb-2026 07:26:01 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[20-Feb-2026 07:26:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[27-Feb-2026 00:03:19 Asia/Dhaka] PHP Warning:  unlink(/home/agamicom/public_html/storage/logs/laravel-2026-02-20.log): No such file or directory in /home/agamicom/public_html/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php on line 156
+[27-Feb-2026 00:03:19 Asia/Dhaka] PHP Warning:  unlink(/home/agamicom/public_html/storage/logs/laravel-2026-02-20.log): No such file or directory in /home/agamicom/public_html/vendor/monolog/monolog/src/Monolog/Handler/RotatingFileHandler.php on line 156
+[02-Mar-2026 04:54:42 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[02-Mar-2026 04:54:42 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[03-Mar-2026 09:21:25 UTC] PHP Warning:  require_once(/home/agamicom/public_html/public/index.php): Failed to open stream: No such file or directory in /home/agamicom/public_html/server.php on line 21
+[03-Mar-2026 09:21:25 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/agamicom/public_html/public/index.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/agamicom/public_html/server.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/agamicom/public_html/server.php on line 21
+[12-Mar-2026 09:35:05 Asia/Dhaka] PHP Fatal error:  Uncaught UnexpectedValueException: Writing to the log file failed: Write of 30118 bytes failed with errno=28 No space left on device
+The exception occurred while attempting to log: Route [home] not defined.
+Context: {"view":{"view":"\/home\/agamicom\/public_html\/resources\/views\/frontend\/layouts\/app.blade.php","data":{"errors":"<pre class=sf-dump id=sf-dump-1282772155 data-indent-pad=\"  \"><span class=sf-dump-note>Illuminate\\Support\\ViewErrorBag<\/span> {<a class=sf-dump-ref>#3136<\/a><samp data-depth=1 class=sf-dump-expanded>\n  #<span class=sf-dump-protected title=\"Protected property\">bags<\/span>: []\n<\/samp>}\n<\/pre><script>Sfdump(\"sf-dump-1282772155\", {\"maxDepth\":3,\"maxStringLength\":160})<\/script>\n","exception":"<pre class=sf-dump id=sf-dump-194605318 data-indent-pad=\"  \"><span class=sf-dump-note>Symfony\\Component\\HttpKernel\\Exception\\HttpException<\/span> {<a class=sf-dump-ref>#3139<\/a><samp data-depth=1 class=sf-dump-expanded>\n  #<span class=sf-dump-protected title=\"Protected property\">message<\/span>: \"\"\"\n    <span class=sf-dump-str title=\"346 characters\">Writing to the log file failed: Write of 4900 bytes failed with errno=28 No space left on device<span class=\"sf-dump-default sf-dump-ns\">\\n<\/span><\/span>\n    <span class=sf-dump-str title=\"346 characters\">The exception occurred while attempting to log: Writing to the log file failed: Write of 69 bytes failed with errno=28 No space left on device<span class=\"sf-dump-default sf-dump-ns\">\\n<\/span><\/span>\n    <span class=sf-dump-str title=\"346 characters\">The exception occurred while attempting to log: UsomsServiceProvider: Booting...<span class=\"sf-dump-default sf-dump-ns\">\\n<\/span><\/span>\n    <span class=sf-dump-str title=\"346 characters\">Context: {&quot;exception&quot;:{}}<\/span>\n    \"\"\"\n  #<span class=sf-dump-protected title=\"Protected property\">code<\/span>: <span class=sf-dump-num>0<\/span>\n  #<span class=sf-dump-protected title=\"Protected property\">file<\/span>: \"<span class=sf-dump-str title=\"\/home\/agamicom\/public_html\/vendor\/laravel\/framework\/src\/Illuminate\/Foundation\/Exceptions\/Handler.php\n100 characters\"><span class=\"sf-dump-ellipsis sf-dump-ellipsis-path\">\/home\/agamicom\/public_html\/vendor<\/span><span class=\"sf-dump-ellipsis sf-dump-ellipsis-path\">\/laravel\/framework\/<\/span>src\/Illuminate\/Foundation\/Exceptions\/Handler.php<\/span>\"\n  #<span class=sf-dump-protected title=\"Protected property\">line<\/span>: <span class=sf-dump-num>646<\/span>\n  -<span class=sf-dump-private title=\"Private property defined in class:&#10;`Exception`\">previous<\/span>: <span class=sf-dump-note>UnexpectedValueException<\/span> {<a class=sf-dump-ref href=#sf-dump-194605318-ref23135 title=\"7 occurrences\">#3135<\/a><samp data-depth=2 id=sf-dump-194605318-ref23135 class=sf-dump-compact>\n    #<span class=sf-dump-protected title=\"Protected property\">message<\/span>: \"\"\"\n      <span class=sf-dump-str title=\"346 characters\">Writing to the log file failed: Write of 4900 bytes failed with errno=28 No space left on device<span class=\"sf-dump-default sf-dump-ns\">\\n<\/span><\/span>\n      <span [13-Mar-2026 03:37:50 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[13-Mar-2026 04:38:51 Asia/Dhaka] PHP Fatal error:  Uncaught UnexpectedValueException: Writing to the log file failed: Write of 30120 bytes failed with errno=28 No space left on device
+The exception occurred while attempting to log: Route [home] not defined.
+Context: {"view":{"view":"\/home\/agamicom\/public_html\/resources\/views\/frontend\/layouts\/app.blade.php","data":{"errors":"<pre class=sf-dump id=sf-dump-574889638 data-indent-pad=\"  \"><span class=sf-dump-note>Illuminate\\Support\\ViewErrorBag<\/span> {<a class=sf-dump-ref>#3136<\/a><samp data-depth=1 class=sf-dump-expanded>\n  #<span class=sf-dump-protected title=\"Protected property\">bags<\/span>: []\n<\/samp>}\n<\/pre><script>Sfdump(\"sf-dump-574889638\", {\"maxDepth\":3,\"maxStringLength\":160})<\/script>\n","exception":"<pre class=sf-dump id=sf-dump-1907913092 data-indent-pad=\"  \"><span class=sf-dump-note>Symfony\\Component\\HttpKernel\\Exception\\HttpException<\/span> {<a class=sf-dump-ref>#3139<\/a><samp data-depth=1 class=sf-dump-expanded>\n  #<span class=sf-dump-protected title=\"Protected property\">message<\/span>: \"\"\"\n    <span class=sf-dump-str title=\"346 characters\">Writing to the log file failed: Write of 4900 bytes failed with errno=28 No space left on device<span class=\"sf-dump-default sf-dump-ns\">\\n<\/span><\/span>\n    <span class=sf-dump-str title=\"346 characters\">The exception occurred while attempting to log: Writing to the log file failed: Write of 69 bytes failed with errno=28 No space left on device<span class=\"sf-dump-default sf-dump-ns\">\\n<\/span><\/span>\n    <span class=sf-dump-str title=\"346 characters\">The exception occurred while attempting to log: UsomsServiceProvider: Booting...<span class=\"sf-dump-default sf-dump-ns\">\\n<\/span><\/span>\n    <span class=sf-dump-str title=\"346 characters\">Context: {&quot;exception&quot;:{}}<\/span>\n    \"\"\"\n  #<span class=sf-dump-protected title=\"Protected property\">code<\/span>: <span class=sf-dump-num>0<\/span>\n  #<span class=sf-dump-protected title=\"Protected property\">file<\/span>: \"<span class=sf-dump-str title=\"\/home\/agamicom\/public_html\/vendor\/laravel\/framework\/src\/Illuminate\/Foundation\/Exceptions\/Handler.php\n100 characters\"><span class=\"sf-dump-ellipsis sf-dump-ellipsis-path\">\/home\/agamicom\/public_html\/vendor<\/span><span class=\"sf-dump-ellipsis sf-dump-ellipsis-path\">\/laravel\/framework\/<\/span>src\/Illuminate\/Foundation\/Exceptions\/Handler.php<\/span>\"\n  #<span class=sf-dump-protected title=\"Protected property\">line<\/span>: <span class=sf-dump-num>646<\/span>\n  -<span class=sf-dump-private title=\"Private property defined in class:&#10;`Exception`\">previous<\/span>: <span class=sf-dump-note>UnexpectedValueException<\/span> {<a class=sf-dump-ref href=#sf-dump-1907913092-ref23135 title=\"7 occurrences\">#3135<\/a><samp data-depth=2 id=sf-dump-1907913092-ref23135 class=sf-dump-compact>\n    #<span class=sf-dump-protected title=\"Protected property\">message<\/span>: \"\"\"\n      <span class=sf-dump-str title=\"346 characters\">Writing to the log file failed: Write of 4900 bytes failed with errno=28 No space left on device<span class=\"sf-dump-default sf-dump-ns\">\\n<\/span><\/span>\n      <span class=sf-dump-str title=\"346 characters\">The exception occurred while attempting to log: Writing to the log file failed: Write of 69 bytes failed with errno=28 No space left on device<span class=\"sf-dump-default sf-dump-ns\">\\n<\/span><\/span>\n      <span class=sf-dump-str title=\"346 characters\">The exception occurred while attempting to log: UsomsServiceProvider: Booting...<span class=\"sf-dump-default sf-dump-ns\">\\n<\/span><\/span>\n      <span class=sf-dump-str title=\"346 characters\">Context: {&quot;exception&quot;:{}}<\/span>\n      \"\"\"\n    #<span class=sf-dump-protected title=\"Prote[26-Mar-2026 12:21:41 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[26-Mar-2026 12:29:59 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[11-Apr-2026 07:57:38 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[13-Apr-2026 11:53:15 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[14-Apr-2026 11:58:56 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[15-Apr-2026 23:07:31 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[15-Apr-2026 23:15:10 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[15-Apr-2026 23:18:06 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[16-Apr-2026 10:34:26 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[16-Apr-2026 10:49:01 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[16-Apr-2026 10:54:41 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[16-Apr-2026 10:59:58 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[16-Apr-2026 13:49:31 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[16-Apr-2026 13:52:02 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[16-Apr-2026 14:08:07 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[16-Apr-2026 14:19:12 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[16-Apr-2026 14:29:22 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[16-Apr-2026 20:59:37 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[01-May-2026 11:34:57 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[01-May-2026 12:36:31 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[01-May-2026 15:23:12 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[03-May-2026 12:06:07 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[03-May-2026 21:33:44 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[04-May-2026 14:18:59 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64
+[04-May-2026 16:44:11 Asia/Dhaka] PHP Deprecated:  Optional parameter $phone declared before required parameter $order is implicitly treated as a required parameter in /home/agamicom/public_html/app/Utility/SmsUtility.php on line 64

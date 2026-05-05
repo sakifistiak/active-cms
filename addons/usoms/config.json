@@ -1,0 +1,26 @@
+{
+    "name": "Unified Smart Order Management System",
+    "unique_identifier": "usoms",
+    "version": "1.0",
+    "minimum_item_version": "1.0",
+    "activated": 1,
+    "addon_banner": "banner.jpg",
+    "author": "Antigravity",
+    "item_id": "usoms-pro",
+    "directory": [
+        {
+            "name": [
+                "addons/usoms"
+            ]
+        }
+    ],
+    "files": [],
+    "folders": [
+        {
+            "root_directory": "addons/usoms",
+            "update_directory": "addons/usoms"
+        }
+    ],
+    "namespace": "Addons\\Usoms",
+    "purchase_code": null
+}

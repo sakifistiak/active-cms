@@ -1,0 +1,10 @@
+{
+    "name": "Bizbot - WhatsApp & SMS Automation",
+    "unique_identifier": "bizbot",
+    "version": "2.3.2",
+    "activated": 1,
+    "author": "Antigravity",
+    "item_id": "bizbot-addon",
+    "image": "assets/images/logo.png",
+    "description": "Unified WhatsApp & SMS automation for Agami. Features status notifications, courier tracking, and abandoned cart recovery."
+}
