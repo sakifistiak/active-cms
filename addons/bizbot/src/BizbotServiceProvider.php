@@ -29,8 +29,12 @@ class BizbotServiceProvider extends ServiceProvider
     public function boot()
     {
         // Check Addon Activation Status
-        if (!\Illuminate\Support\Facades\Schema::hasTable('addons') || 
-            !\App\Models\Addon::where('unique_identifier', 'bizbot')->where('activated', 1)->exists()) {
+        try {
+            if (!Schema::hasTable('addons') ||
+                !\App\Models\Addon::where('unique_identifier', 'bizbot')->where('activated', 1)->exists()) {
+                return;
+            }
+        } catch (\Throwable $e) {
             return;
         }
 

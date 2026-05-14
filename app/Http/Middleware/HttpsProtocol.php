@@ -15,8 +15,15 @@ class HttpsProtocol {
     public function handle($request, Closure $next)
     {
         if (env('FORCE_HTTPS') == "On" && !$request->secure()) {
+            $host = strtolower($request->getHost());
+            $localHosts = ['127.0.0.1', 'localhost', '::1'];
+            if (in_array($host, $localHosts, true) || str_ends_with($host, '.localhost')) {
+                return $next($request);
+            }
+
             return redirect()->secure($request->getRequestUri());
         }
+
         return $next($request);
     }
 }

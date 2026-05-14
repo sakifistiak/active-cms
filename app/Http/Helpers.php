@@ -1232,6 +1232,34 @@ if (!function_exists('app_timezone')) {
     }
 }
 
+if (!function_exists('asset_public_path_prefix')) {
+    /**
+     * URL segment before paths that live under Laravel's public/ directory.
+     * Empty when the web server's document root is already public/ (artisan serve,
+     * typical nginx/apache pointed at public/). "public/" when docroot is the project
+     * root (some shared hosting layouts).
+     */
+    function asset_public_path_prefix(): string
+    {
+        static $prefix;
+
+        if ($prefix !== null) {
+            return $prefix;
+        }
+
+        $docRoot = !empty($_SERVER['DOCUMENT_ROOT']) ? realpath($_SERVER['DOCUMENT_ROOT']) : false;
+        $publicDir = realpath(public_path());
+
+        if ($docRoot && $publicDir && strcasecmp($docRoot, $publicDir) === 0) {
+            $prefix = '';
+        } else {
+            $prefix = 'public/';
+        }
+
+        return $prefix;
+    }
+}
+
 //return file uploaded via uploader
 if (!function_exists('uploaded_asset')) {
     function uploaded_asset($id)
@@ -1257,7 +1285,7 @@ if (!function_exists('my_asset')) {
             return Storage::disk(config('filesystems.default'))->url($path);
         }
 
-        return app('url')->asset('public/' . $path, $secure);
+        return app('url')->asset(asset_public_path_prefix() . $path, $secure);
     }
 }
 
@@ -1271,7 +1299,7 @@ if (!function_exists('static_asset')) {
      */
     function static_asset($path, $secure = null)
     {
-        return app('url')->asset('public/' . $path, $secure);
+        return app('url')->asset(asset_public_path_prefix() . $path, $secure);
     }
 }
 
@@ -1301,7 +1329,7 @@ if (!function_exists('getFileBaseURL')) {
             return env(Str::upper(env('FILESYSTEM_DRIVER')) . '_URL') . '/';
         }
 
-        return getBaseURL() . 'public/';
+        return getBaseURL() . asset_public_path_prefix();
     }
 }
 
